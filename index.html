@@ -1,0 +1,174 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>想玩新 3A 大作，一定要換電腦嗎？</title><style>*{box-sizing:border-box}
+:root{--navy:#081626;--cyan:#55f3db;--gold:#ffbf73;--ink:#11273c;--muted:#51677a;--accent:#007769;--line:#cfdce3;--soft:#eff5f7;--mono:Consolas,"Courier New",monospace}
+body,h1,h2,h3,p,figure{margin:0}
+body{font:16px/1.65 "Noto Sans TC","Microsoft JhengHei",sans-serif;color:var(--ink);overflow-wrap:anywhere}
+a{color:inherit;text-decoration:none}
+em{color:var(--cyan);font-style:normal}
+b,strong,h1,h2,h3{font-weight:750}
+.brand{display:inline-flex;align-items:center;gap:12px;white-space:nowrap;font:bold italic 17px/1 Arial,sans-serif;letter-spacing:1.2px}
+.brand i,.stub i{display:block;transform:skewX(-22deg);width:26px;height:17px;margin-left:3px;background:repeating-linear-gradient(90deg,var(--accent) 0 6px,transparent 6px 10px)}
+.grid{background-color:var(--navy);color:white;--accent:var(--cyan);background-image:linear-gradient(90deg,#081626 10%,transparent 95%),linear-gradient(#8cb4d00d 1px,transparent 1px),linear-gradient(90deg,#8cb4d00d 1px,transparent 1px),radial-gradient(ellipse at 82% 48%,#104358,transparent 55%);background-size:auto,44px 44px,44px 44px,auto}
+.notice{display:flex;align-items:center;gap:17px;flex-wrap:wrap;color:#c5d4e2;font-size:13px;letter-spacing:.04em}
+.notice b{font-weight:600;color:var(--cyan)}
+.notice span:before{content:"";display:inline-block;height:7px;width:7px;background:var(--gold);border-radius:50%;margin:0 8px 2px 0}
+.ticket{width:100%;position:relative;transform:rotate(-6deg);filter:drop-shadow(0 24px 18px #0003);font-size:16px;line-height:1.4;color:var(--navy);--accent:var(--navy)}
+.pass{padding:1.45em 1.8em 1.8em;border-radius:17px 17px 0 0;background:linear-gradient(110deg,#79ffe1,#38e1df);mask:radial-gradient(circle at bottom left,transparent 11px,#000 11.5px) left/51% 100% no-repeat,radial-gradient(circle at bottom right,transparent 11px,#000 11.5px) right/51% 100% no-repeat}
+.passhead,.stub{display:flex;align-items:center;justify-content:space-between}
+.passhead{padding-bottom:1em;border-bottom:1px solid #10253955}
+.passhead small,.stub small{font-size:.81em;font-weight:650;letter-spacing:.06em}
+.passhead .brand{font-size:.88em;gap:.6em}
+.passhead .brand i{height:14px}
+.pass strong{display:block;font-size:2.58em;font-weight:900;letter-spacing:.01em;line-height:1.2;margin:.55em 0 .2em}
+.pass p{font-size:.95em;font-weight:550}
+.stub{border-radius:0 0 17px 17px;padding:1.25em 1.8em;background:#d7fff6;border-top:2px dashed #05525670;mask:radial-gradient(circle at top left,transparent 11px,#000 11.5px) left/51% 100% no-repeat,radial-gradient(circle at top right,transparent 11px,#000 11.5px) right/51% 100% no-repeat}
+.stub b{font-size:1.13em}
+.stub i{height:23px;width:40px;background:repeating-linear-gradient(90deg,currentColor 0 3px,transparent 3px 6px)}
+.screen{aspect-ratio:16/9;display:grid;place-items:center;position:relative;color:var(--muted);background:var(--soft);border:1px solid var(--line);--mark:#648697}
+.screen:before,.screen i{content:"";position:absolute;inset:13px;background:linear-gradient(var(--mark) 0 0) left top,linear-gradient(var(--mark) 0 0) right top,linear-gradient(var(--mark) 0 0) left bottom,linear-gradient(var(--mark) 0 0) right bottom;background-repeat:no-repeat;background-size:13px 1px}
+.screen i{background-size:1px 13px}
+.screen:has(img):before{display:none}
+.screen img,video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain}
+.shot,.ratio{position:absolute;top:20px;font-size:13px;font-weight:550;letter-spacing:.05em}
+.shot{left:24px}
+.ratio{right:24px;font-family:var(--mono)}
+.scene{text-align:center;max-width:70%;text-wrap:balance;line-height:1.75}
+.scene b{color:var(--accent);display:block;font-size:.9em;margin-bottom:.6em;letter-spacing:.12em}
+figcaption{display:flex;gap:16px;align-items:baseline;font-size:18px;font-weight:600;line-height:1.55;padding:13px 0}
+figcaption b,.question>b,.record h3 b,summary b{font:bold 19px var(--mono);color:var(--accent)}
+.url,.entry,.cut,.question{border-bottom:1px solid var(--line);display:flex;align-items:baseline;gap:1em;padding:12px 0}
+.url a{color:var(--accent);text-decoration:underline}
+.pending{color:#965213;font-size:.93em}
+.guide,.entry b,.question p,.timeline b{color:var(--muted)}
+.entry>b{flex:0 0 13em;font-weight:550}
+.entry>div,.record .entry>div{white-space:pre-line}
+.entry>div>span+span{margin-left:2em}
+.zones{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.zones .entry{background:var(--soft);display:block;padding:15px;border:0}
+.zones b{display:block;color:var(--accent);padding-bottom:7px}
+.cut{align-items:center}
+.cut time{font:bold 15px var(--mono);color:var(--accent);min-width:5.5em}
+.cut b{font-size:14px;font-weight:500;min-width:7.7em}
+.cut.still time{color:#a04f0c}
+.question>div{flex:1}
+.question p{margin:4px 0 10px}
+.prompt,.risk{background:var(--soft);border-left:3px solid var(--accent);padding:18px 22px;margin:22px 0}
+.prompt b,.risk b{color:var(--accent)}
+.prompt p,.risk p{margin-top:6px}
+.record h3{display:flex;align-items:baseline;gap:15px}
+.record .entry{padding:3px 0;border:0}
+.record .entry>b{flex-basis:5em}
+.record .entry:last-child{color:var(--muted);font-size:.93em}
+.future h3{margin-bottom:7px}
+body{font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.55;color:#102335;letter-spacing:.012em;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+:root{--ink:#102335;--dark:#091827;--jade:#00776d;--mint:#66f2d8;--muted:#435b70;--line:#ccdae0}
+img,video{display:block;width:100%;height:auto}h1,h2,h3,b,strong{font-weight:760}a{color:var(--jade);text-decoration:underline;text-underline-offset:4px}em{color:var(--mint)}
+.opening{background:var(--dark);color:#f9fcff;position:relative;padding:41px 51px 37px;border-top:6px solid var(--mint)}
+.top,.ptop,.running,.section,.filmmeta,.filelink,.amount,.map h3{display:flex;align-items:center;justify-content:space-between}
+.top,.ptop{font-size:14px;font-weight:650;letter-spacing:.05em;color:var(--mint)}
+.top b,.ptop b{color:#d6e2ef;font-weight:500}
+.top i,.ptop i{display:inline-block;vertical-align:0;width:6px;height:12px;background:var(--mint);transform:skew(-18deg);margin:0 15px 0 2px;box-shadow:8px 0 var(--mint)}
+.opening h1{font-size:54px;line-height:1.2;letter-spacing:-.035em;margin:29px 0 19px;font-weight:860}
+.opening p{font-size:19px;line-height:1.8;color:#ecf4f7}
+.opening small{display:block;margin-top:14px;font-size:13px;color:#b0c4d4}
+.section{margin:0 0 19px;border-top:2px solid var(--ink);padding-top:11px}
+.section h2{font-size:24px}.section b,.running b{font:700 15px Consolas,"Microsoft JhengHei",monospace;color:var(--jade)}
+.story img,video,.strip img{border-radius:7px}
+.story figcaption{display:flex;align-items:baseline;gap:14px;margin-top:11px;font-size:16px;font-weight:530;letter-spacing:0}
+.story figcaption b,.journal article>b{font:700 18px Consolas,monospace;color:var(--jade)}
+.web{background:#edf2f4}.web main{width:min(100%,960px);margin:0 auto;background:white;padding:0 54px 64px}
+.web .opening{margin:0 -54px;padding:48px 54px}.web .opening h1{font-size:clamp(36px,5vw,64px)}.web .opening p{max-width:744px}
+.web .story{margin:0 0 45px}.web .story figcaption{font-size:18px}.web .section{margin-top:56px}
+.web .storyset .section{margin-top:38px}.filmmeta{margin-top:12px;font-size:15px;color:var(--muted)}
+.web video{background:#081626;aspect-ratio:16/9}.web .risk{margin-top:20px;line-height:1.8;color:var(--muted)}
+.web .journal article{padding:23px 0}.web .journal article p,.web .journal q,.web .field p{font-size:16px}.web .field{padding:12px 0}
+@media screen and (max-width:650px){
+.web main{padding:0 17px 36px}.web .opening{margin:0 -17px;padding:24px 17px}.web .opening h1{font-size:clamp(29px,9vw,42px);margin:24px 0 17px}.web .opening p{font-size:16px}
+.top,.web .opening small{font-size:12px;letter-spacing:0}.web .story figcaption{font-size:16px;gap:10px}.web .story{margin-bottom:32px}.filmmeta{font-size:13px}.web .section{margin-top:36px}.section h2{font-size:22px}
+}
+@page{size:A4;margin:0}
+.page,.sheet{width:210mm;height:296.8mm;position:relative;break-after:page;overflow:hidden;padding:0 13mm 11mm;background:white}
+.page:last-child,.sheet:last-child{break-after:auto}.running{margin:29px 0 18px;border-bottom:1px solid var(--line);padding-bottom:10px;font-size:13px;font-weight:660;color:var(--muted);letter-spacing:.075em}
+.running b{font-size:13px}.first .opening{margin:0 -13mm 29px;padding:42px 13mm 39px}
+.first .section{border:0;padding:0;margin-bottom:16px}.double .story+.story{margin-top:36px;padding-top:28px;border-top:1px solid var(--line)}
+.filmprint{margin-top:52px}.filmprint .section{margin-bottom:10px}.filmprint>p{color:var(--muted);font-size:16px}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0 28px}
+.strip b,.strip span{display:block}.strip b{font:700 14px Consolas;color:var(--jade);margin:9px 0 3px}.strip span{font-weight:650;font-size:15px}
+.filelink{background:var(--dark);color:var(--mint);padding:19px 23px;border-radius:6px}.filelink span{color:white;font-size:14px}
+.filmprint .path{font-size:14px;margin-top:12px}
+.sheet{background:var(--dark);color:#f6fbff;padding:32px 36px 26px;border-top:7px solid var(--mint)}
+.sheet h2{font-size:41px;letter-spacing:-.035em;margin:15px 0 4px;line-height:1.32;font-weight:880}
+.plead{font-size:17px;color:#dce8f4;letter-spacing:0}.compare,.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:21px}
+.compare>div,.map,.chart{overflow:hidden;border-radius:8px}.compare>div{background:#172d41}
+.compare p{display:flex;align-items:center;padding:11px 10px;gap:9px;font-size:14px;letter-spacing:-.025em}
+.compare b{color:var(--gold);white-space:nowrap}.compare div+div b{color:var(--mint)}
+.pair{grid-template-columns:1.4fr 1fr;margin-top:16px}
+.map{background:white;color:var(--ink);padding:10px 14px}.map h3{font-size:18px;margin:1px 0 7px}.map small{color:var(--muted);font-size:12px}
+.chart{background:#153149;padding:19px 19px 14px}.chart h3{font-size:22px}.chart small{color:#c8dbe5;font-size:13px;display:block;margin-top:3px}
+.amount{margin-top:16px;font-size:15px}.amount strong{font:700 25px Consolas;color:var(--gold)}.amount:nth-of-type(3) strong{color:var(--mint)}
+.track{height:13px;background:#071827;margin:3px 0 5px}.track i{display:block;height:100%;background:var(--gold)}.track:nth-of-type(4) i{background:var(--mint)}
+.diff{border-top:1px solid #486579;margin:16px 0 9px;padding-top:9px}.diff strong{color:var(--mint);font:700 33px/1.2 Consolas}
+.chart p{font-size:13px;line-height:1.55;color:#e0e9ef}
+.explain,.impact p{display:flex;align-items:baseline;font-size:15px;letter-spacing:0}
+.explain{margin:15px 0 14px}.explain b,.impact b{flex:0 0 104px;color:var(--mint)}.explain b{color:#ff9b9b}.impact p{padding:10px 0;border-top:1px solid #385165}.impact p:nth-child(2) b{color:var(--gold)}
+.writing .section{margin-bottom:8px}.field{padding:9px 0 10px}.field h3,.journal h3{font-size:17px}
+.field p,.journal p,.journal q{font-size:15px;color:var(--muted);margin-top:4px;line-height:1.65}
+.line{border-bottom:1px dashed #a6b9c5;height:25px}.writing+.writing{margin-top:30px}
+.print .writing:first-of-type .section{border:0;padding-top:2px}
+.journal .description{margin:11px 0 12px}
+.journal article{display:flex;gap:16px;padding:15px 0;border-top:1px solid var(--line)}
+.journal article>b{padding-top:3px}.journal article h3{margin-bottom:4px}.journal q{display:block;color:var(--jade);font-weight:600;quotes:"「" "」"} .journal .more{padding:16px 19px;background:#eef5f6;color:var(--ink);margin-top:12px}
+
+.story figcaption b,.journal article>b{flex:none;white-space:nowrap}
+.print .first .opening{padding:55px 13mm 48px;margin-bottom:37px}
+.print .first h1{font-size:64px;margin:35px 0 23px}
+.print .first .opening p{font-size:21px;line-height:1.8}
+.print .first .opening small{font-size:14px}
+.print .story figcaption{font-size:17px}
+.print .journal article{padding:20px 0}
+.print .journal p,.print .journal q,.print .field p{font-size:16px}
+.print .field .line{height:30px}
+.print .filmprint{margin-top:66px}.print .strip{margin:27px 0 34px}
+.print .impact p{padding:12px 0}
+.web .story figcaption span{text-wrap:pretty}
+
+
+#film iframe{display:block;aspect-ratio:16/9;border:0;border-radius:7px;width:100%;background:#091827}
+.filelink{text-decoration:none}.filelink span{font-family:Consolas,monospace;font-size:16px}
+.sheet .plead{font-size:16px}.sheet .chart p{font-size:13.2px}.sheet .chart{padding:15px 16px}.sheet .chart .amount{margin-top:13px}.amount strong{font-size:21px}.chart .diff{margin:13px 0 7px}.chart .diff strong{font-size:31px}
+.essay h3{font-size:18px;margin:0 0 5px;color:#006f66}.essay p,.essay ul{line-height:1.75;font-size:17px;margin:0}
+.essay article{margin:18px 0}.essay ul{padding-left:24px}.essay li::marker{color:var(--jade)}
+.essay .note{color:#4a5d6a;font-size:14px}.reflection article:last-child{color:white;background:var(--dark);padding:16px 19px;border-radius:6px}
+.reflection article:last-child h3{color:var(--mint)}.web .method article{padding-bottom:18px;border-bottom:1px solid var(--line)}
+.print .essay .section,.print .records .section{border-top:none;padding-top:0;margin-bottom:12px}
+.print .method h3{font-size:21px}.print .method article{margin:22px 0 0;padding:18px 0 0;border-top:1px solid var(--line)}
+.print .method p{font-size:18px;line-height:1.86;text-align:justify}.print .method h3{margin-bottom:9px}
+.print .method{counter-reset:sub}.print .method h3:before{content:counter(sub,decimal-leading-zero);counter-increment:sub;color:var(--jade);font:700 20px Consolas;margin-right:15px}
+.print .essay .section h2{font-size:25px}
+.print .responses article{margin:10px 0}.print .responses h3{font-size:16px;margin-bottom:2px}
+.print .responses p,.print .responses ul{font-size:15.4px;line-height:1.56;letter-spacing:0}
+.print .responses .note{font-size:13px}.print .reflection .section{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}
+.print .responses .reflection article:last-child{padding:12px 16px}
+table{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:22px;font-size:16px;text-align:left}th{background:var(--dark);color:var(--mint);padding:14px 9px}
+td{padding:17px 9px;vertical-align:top;border-bottom:1px solid #bfd1d7;line-height:1.62}
+td:first-child{font-weight:700;color:var(--jade)}tr:nth-child(even) td{background:#f0f6f7}
+th:first-child{width:19%}th:nth-child(2){width:19%}th:nth-child(3){width:28%}
+.alllinks{margin-top:30px}.alllinks a{display:flex;align-items:center;justify-content:space-between;color:var(--dark);border-bottom:1px solid var(--line);padding:16px 0;text-decoration:none}.alllinks b{color:var(--jade)}.alllinks span{font:15px Consolas,monospace}
+.web .alllinks a{color:var(--mint);background:var(--dark);padding:18px 21px;border-radius:6px}.web .alllinks b{color:inherit}
+@media screen and (max-width:800px){.records table,.records tr,.records td,.records tbody{display:block}.records thead{display:none}
+.records td{display:grid;grid-template-columns:82px 1fr;gap:8px;padding:6px 0;border:0;background:transparent}
+.records tr{padding:12px 0;border-top:1px solid var(--line)}.records td:before{content:attr(data-label);font-size:14px;font-weight:650;color:var(--muted);padding-top:1px}
+.web .essay p,.web .essay ul{font-size:16px}.web .essay .note{font-size:14px}}
+
+.print .method p{font-size:20px;line-height:1.84;text-wrap:pretty}
+.print .method article{margin-top:28px;padding-top:21px}
+.print .responses p,.print .responses ul{font-size:16.8px;line-height:1.62;text-wrap:pretty}
+.print .responses .note{font-size:14px}.print .responses article{margin:13px 0}
+.print .responses h3{font-size:17.5px}
+.print .end table{font-size:17px}.print .end td{padding:22px 9px;text-wrap:pretty}
+.print .end .alllinks a{padding:21px 0}
+</style></head><body class="web"><main><header class="opening"><div class="top"><span><i></i>圖片與影片由 AI 生成</span><b>虛構未來情境</b></div>
+<h1>想玩新 3A 大作，<br><em>一定要換電腦嗎？</em></h1>
+<p>等了這麼久，GTA 7 終於上市了。大學生打開顯卡價目表，笑容卻僵住了。為了玩一款遊戲，真得先換一台電腦？遊戲公司也在算另一筆帳。</p>
+<small>遊戲上市、人物情節、價格與效能數據均為虛構示意。</small></header><section class="storyset"><div class="section"><h2>圖片故事</h2><b>01 — 08</b></div><figure class="story"><img src="assets/01.png" alt="大學生在宿舍對著顯示 GTA 7 上市消息的筆電握拳。"><figcaption><b>01</b><span>GTA 7 終於上市，他連換電腦的理由都想好了。</span></figcaption></figure><figure class="story"><img src="assets/02.png" alt="筆電顯示三款 RTX 60 系列顯卡的虛構價目。"><figcaption><b>02</b><span>看到虛構的顯卡報價，他忍不住問：「蛤？現在顯卡這麼貴？」</span></figcaption></figure><figure class="story"><img src="assets/03.png" alt="男主角雙手抱頭往後靠，筆電顯示虛構的顯卡發表畫面。"><figcaption><b>03</b><span>他氣得笑了，往椅背一靠：「資本，你贏了。」</span></figcaption></figure><figure class="story"><img src="assets/04.png" alt="緊急會議上，主管盯著下滑的玩家人數示意圖。"><figcaption><b>04</b><span>每一個想玩卻玩不了的玩家，都可能是遊戲公司流失的顧客。</span></figcaption></figure><figure class="story"><img src="assets/05.png" alt="購買頁顯示 NT$2,290 與可選領的 100 小時雲端遊玩額度。"><figcaption><b>05</b><span>買遊戲可免費選領 100 小時雲端額度，算力費由遊戲公司按用量支付。</span></figcaption></figure><figure class="story"><img src="assets/06.png" alt="玩家戴著耳機在筆電上玩賽車遊戲。"><figcaption><b>06</b><span>遊戲在遠端伺服器運算，他用手邊的筆電就能開玩。</span></figcaption></figure><figure class="story"><img src="assets/07.png" alt="堆滿顯卡的電腦店裡，老闆獨自坐在櫃檯。"><figcaption><b>07</b><span>店裡的顯卡還在架上，老闆托著腮說：「可惡的雲端……」</span></figcaption></figure><figure class="story"><img src="assets/08.png" alt="筆電連向雲端伺服器，旁邊寫著「購買遊戲，也購買遊玩的能力」。"><figcaption><b>08</b><span>購買遊戲，也購買遊玩的能力。</span></figcaption></figure></section>
+<section id="film"><div class="section"><h2>正式短片</h2><b>00:57</b></div><iframe loading="lazy" title="正式短片｜想玩新 3A 大作，一定要換電腦嗎？" src="https://www.youtube.com/embed/36FqfML539I" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><div class="filmmeta"><span>中文配音　／　繁體中文字幕</span><a href="https://youtu.be/36FqfML539I">在 YouTube 觀看 ↗</a></div></section><section id="poster"><div class="section"><h2>視覺化海報</h2><b>A4</b></div><a href="Poster.png"><img src="Poster.png" alt="直式海報。購買遊戲，也購買遊玩的能力。原有模式初始支出 NT$57,280，新商業模式 NT$2,290，差額 NT$54,990。點選放大。"></a>
+<p class="filmmeta"><a href="Poster.png">開啟完整海報 ↗</a><a href="assets/w13_original_diagram.png">放大 W13 原圖 ↗</a></p></section><section class="essay method"><div class="section"><h2>方法自述</h2><b></b></div><div><article><h3>打破的假設與創意類型</h3><p>遊戲產業通常默認玩家必須自行負擔遊戲所需的硬體或算力成本。我將遊戲銷售、雲端遊戲及企業補貼的概念結合，改為玩家購買遊戲後即可免費選領一定額度的雲端遊玩時數，由遊戲公司負擔算力費用。這偏向組合式創意，因為相關技術及商業邏輯本身已經存在，我嘗試的是將它們重新組合並應用於遊戲產業。</p></article><article><h3>AI 工具與使用方式</h3><p>使用 ChatGPT 協助商業發想、故事分鏡、圖片生成及影片腳本設計；使用 Gemini 協助了解 Google Flow 的操作；使用 Google Flow 將分鏡圖轉成動態影片；使用 Codex 完成影片後製、海報、網站及 PDF 排版。</p></article><article><h3>AI 與人的分工</h3><p>AI 提出商業方案、故事與視覺素材後，由我決定採用的方向及取捨。我將原本較正式的故事改為帶有迷因元素的 AI 短劇，並親自確認圖片、影片、配音及配樂。</p></article><article><h3>自己的判斷</h3><p>我認為雲端遊戲本身已經存在，因此創新重點應放在誰負擔算力費用，而非技術本身。此外，我選擇以幽默的方式呈現玩家與零售商的立場，讓作品不只是宣傳新方案，也能呈現商業模式改變所帶來的利益重新分配。</p></article></div></section><section class="essay opinions"><div class="section"><h2>外部盲評</h2><b>AI 評論原文</b></div><article><h3>（1）最先注意到的三樣東西</h3><ul><li>同一位玩家從期待遊戲上市、看到顯卡價格後的錯愕，到最後重新露出笑容的情緒轉折。</li><li>遊戲購買畫面中，免費選領 100 小時雲端遊玩額度的設計。</li><li>玩家開心遊玩與電腦店老闆面對滿架顯卡而苦惱的對比。</li></ul></article><article><h3>（2）這件作品在處理什麼問題</h3><p>它在處理遊戲的硬體門檻如何限制玩家的消費選擇，以及這個門檻如何影響遊戲產業的利益分配。</p></article><article><h3>（3）它在挑戰哪一個大家習以為常的做法</h3><p>它在挑戰「遊戲公司只負責販售遊戲，而玩家必須自行負擔讓遊戲得以運行的硬體成本」這個慣例。</p></article><p class="note">（以上僅根據 PDF 中的圖片故事與商業模式圖解，未將製作紀錄納入判斷，也未觀看連結中的短片。）</p></section><section class="essay reflection"><div class="section"><h2>外部評論對照與反思</h2><b></b></div><article><h3>只有我提到的</h3><p>將既有的雲端遊戲技術與企業補貼模式重新組合，以及遊戲公司新增的銷售利潤能否負擔算力補貼。</p></article><article><h3>雙方都有提到的</h3><p>玩家自行負擔硬體成本的既有假設、硬體門檻對遊戲消費的限制，以及新商業模式對電腦零售商的影響。</p></article><article><h3>只有評論者提到的</h3><p>主角從期待、錯愕到重新露出笑容的情緒轉折，以及玩家與電腦店老闆之間的情緒對比。</p></article><article><h3>對照後的反思</h3><p>外部評論者成功辨認出我想挑戰的商業慣例，也注意到不同角色之間的利益變化，代表圖片故事已能傳達主要創作意圖。不過，評論者較少注意到新商業模式能否長期成立的問題。因此，我決定保留原有作品，並在發表時補充遊戲公司承擔算力成本的前提與限制。</p></article><article><h3>第二版核心說法</h3><p>透過遊戲公司補貼有限的雲端算力，降低玩家的硬體門檻，但新模式能否成立，仍取決於新增銷售利潤能否負擔算力成本。</p></article></section><section class="records"><div class="section"><h2>AI 使用紀錄</h2><b></b></div><table><thead><tr><th scope="col">AI 工具</th><th scope="col">使用目的</th><th scope="col">AI 產出</th><th scope="col">我的處理</th></tr></thead><tbody><tr><td data-label="AI 工具">ChatGPT</td><td data-label="使用目的">商業模式發想</td><td data-label="AI 產出">提出不同的雲端算力付費方案</td><td data-label="我的處理">選擇由遊戲公司補貼算力，玩家免費選領</td></tr><tr><td data-label="AI 工具">ChatGPT</td><td data-label="使用目的">故事與分鏡設計</td><td data-label="AI 產出">規劃八格圖片故事</td><td data-label="我的處理">加入 GTA 7、硬體漲價及迷因元素</td></tr><tr><td data-label="AI 工具">ChatGPT</td><td data-label="使用目的">圖片生成</td><td data-label="AI 產出">生成故事分鏡圖片</td><td data-label="我的處理">挑選並修改畫面</td></tr><tr><td data-label="AI 工具">Google Flow</td><td data-label="使用目的">影片生成</td><td data-label="AI 產出">將靜態圖片轉為動態影片</td><td data-label="我的處理">挑選適合的影片素材</td></tr><tr><td data-label="AI 工具">ChatGPT、Codex</td><td data-label="使用目的">影片腳本與後製</td><td data-label="AI 產出">完成台詞、配音、字幕及剪輯</td><td data-label="我的處理">調整台詞、聲線及配樂，形成 AI 短劇風格</td></tr><tr><td data-label="AI 工具">Codex</td><td data-label="使用目的">作品整合</td><td data-label="AI 產出">製作海報、網站及 PDF</td><td data-label="我的處理">參考老師範例確認版型與內容</td></tr></tbody></table></section><div class="alllinks"><a href="ai-log.html"><b>詳細 AI 使用紀錄 ↗</b></a></div></main></body></html>
